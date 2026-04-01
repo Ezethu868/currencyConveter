@@ -1,0 +1,18 @@
+/*body*/
+body{
+    margin: 0%;
+    padding:0%;
+    font-family: Arial,sans-serif;
+}
+/*button*/
+button{
+    margin: 10px;
+    padding:8px 12px;
+    background-color: #7B337E;
+}
+/*results*/
+#results{
+    margin:5px;
+    padding:10px;
+    border: 1px solid black;
+}
